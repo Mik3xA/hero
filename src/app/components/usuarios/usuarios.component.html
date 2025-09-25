@@ -1,0 +1,74 @@
+<div class="container mt-4">
+  <h2>Nombre: {{ nombre }}</h2>
+  <h2>Edad: {{ edad }}</h2>
+  <h2>Nombre Capitalizado: {{ nombreCapitalizado }}</h2>
+
+  <div class="mt-3">
+    <button class="btn btn-primary me-2" data-bs-toggle="modal" data-bs-target="#modalNombre">
+      Cambiar nombre
+    </button>
+    <button class="btn btn-success me-2" data-bs-toggle="modal" data-bs-target="#modalEdad">
+      Cambiar edad
+    </button>
+    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modalReset">
+      Reset
+    </button>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalNombre" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cambiar Nombre</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input [(ngModel)]="nuevoNombre" class="form-control" placeholder="Nuevo nombre">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button class="btn btn-primary" (click)="cambiarNombre()" data-bs-dismiss="modal">Guardar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalEdad" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cambiar Edad</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input [(ngModel)]="nuevaEdad" type="number" class="form-control" placeholder="Nueva edad">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button class="btn btn-success" (click)="cambiarEdad()" data-bs-dismiss="modal">Guardar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal fade" id="modalReset" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Resetear Nombre Capitalizado</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input [(ngModel)]="nuevoNombreCapitalizado" class="form-control" placeholder="Nuevo nombre capitalizado">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button class="btn btn-danger" (click)="resetNombreCapitalizado()" data-bs-dismiss="modal">Guardar</button>
+      </div>
+    </div>
+  </div>
+</div>

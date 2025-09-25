@@ -1,0 +1,33 @@
+<div class="container mt-5">
+  <h1 class="text-center text-primary mb-4">{{ name() }}</h1>
+
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <dl class="row">
+        <dt class="col-4">Nombre:</dt>
+        <dd class="col-8">{{ name() }}</dd>
+
+        <dt class="col-4">Edad:</dt>
+        <dd class="col-8">{{ age() }}</dd>
+
+        <dt class="col-4">Método:</dt>
+        <dd class="col-8">{{ getHeroDescription() }}</dd>
+
+        <dt class="col-4">Capitalizado:</dt>
+        <dd class="col-8">{{ name().toUpperCase() }}</dd>
+      </dl>
+
+      <div class="d-flex justify-content-center gap-2 mt-3">
+        <button (click)="changeHero()" class="btn btn-primary">
+          Cambiar nombre
+        </button>
+        <button (click)="changeAge()" class="btn btn-success">
+          Cambiar edad
+        </button>
+        <button (click)="resetForm()" class="btn btn-danger">
+          Reset
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
